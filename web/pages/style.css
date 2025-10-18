@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+.body.darkmode {
+    background: #353535;
+}
+body{
+    background: white;
+}
+.header {
+    background: linear-gradient(159deg, #0a7aff, #16fbf2);
+    position: fixed;
+    padding: 4px;
+    display: flex;
+    width: 100%;
+    justify-content: start;
+}
+.controls {
+    background: #7e7a7a29;
+    width: 24vw;
+    height: 100vh;
+    position: fixed;
+}
+.responds {
+    padding-top: 1%;
+    position: absolute;
+    margin-left: 24%;
+}
+img.answerer {
+    width: 70px;
+    height: 70px;
+    border-radius: 70px;
+    object-fit: cover;
+}
+.answerer {
+    display: flex;
+    align-items: center;
+    margin-left: 3px;
+    margin-top: 6px;
+}
+img.answer {
+    width: 78%;
+    margin-left: 16%;
+    border-radius: 20px;
+}
+p.answers {
+    background: linear-gradient(45deg, #308edfd4, #aa3fe9e3);
+    border-radius: 23px 23px 12px 23px;
+    padding: 10px;
+    max-width: 82%;
+    color: white;
+    font-size: 19px;
+}
+p.answer {
+    background: #12d2f6;
+    margin-left: 17%;
+    border-radius: 20px;
+    padding: 8px;
+    font-size: 20px;
+    max-width: 82%;
+    color: white;
+}
+img.answer {
+    width: 83%;
+    margin-left: 16%;
+    border-radius: 20px;
+}
+p.uname {
+    font-size: 23px;
+    margin-top: -26px;
+    margin-left: 9px;
+}
+
+input[type="text"] {
+    width: 84%;
+    background: none;
+    font-size: 23px;
+    height: 90%;
+    border-radius: 35px;
+    border: 2px solid #0fb0fa;
+    padding-left: 25px;
+}
+
+img.send {
+    width: 35px;
+    margin-top: 0px;
+}
+button.send{
+    background: none;
+    border: none;
+}
+.header {
+    background: linear-gradient(159deg, #0a7aff, #16fbf2);
+    position: fixed;
+    padding: 4px;
+    display: flex;
+    width: 100%;
+    justify-content: start;
+}

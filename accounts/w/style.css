@@ -1,0 +1,350 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  display: block;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+::-webkit-scrollbar{
+  width: 2px;
+}
+::-webkit-scrollbar:hover{
+  width: 5px;
+}
+.animated .context {
+  width: 100%;
+  position: absolute;
+  top:50vh;
+  
+}
+
+.animated .context h1{
+  text-align: center;
+  color: rgb(231, 15, 15);
+  font-size: 50px;
+}
+
+.welcome-text {
+  padding: 12%;
+  background: white;
+  height: 41vh;
+  color: white;
+  width: 58%;
+}
+.welcomer {
+  display: flex;
+}
+p.mashfied {
+  background: linear-gradient(45deg, #66c8f7, #0043ffd9);
+  width: 51px;
+  height: 51px;
+  color: transparent;
+  border-radius: 26px 26px 6px 26px;
+}
+p.name {
+  font-size: 56px;
+  margin-top: -12px;
+  color: black;
+  font-weight: 400;
+}
+p.text {
+  color: black;
+}
+.animated .area{
+  background: #4e54c8;  
+  background: -webkit-linear-gradient(to left, #8f94fb, #4e54c8);  
+  width: 100%;
+  height:100vh;
+  
+ 
+}
+
+.animated .circles{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.animated .circles li{
+  position: absolute;
+  display: block;
+  list-style: none;
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  animation: animate 25s linear infinite;
+  bottom: -150px;
+  
+}
+
+.animated .circles li:nth-child(1){
+  left: 25%;
+  width: 80px;
+  height: 80px;
+  background: #0c86b5;
+  animation-delay: 0s;
+}
+
+
+.animated .circles li:nth-child(2){
+  left: 10%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 2s;
+  background: #0c86b5;
+  animation-duration: 12s;
+}
+
+.animated .circles li:nth-child(3){
+  left: 70%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 4s;
+  background: #18bbfc;
+}
+
+.animated .circles li:nth-child(4){
+  left: 40%;
+  width: 60px;
+  height: 60px;
+  animation-delay: 0s;
+  animation-duration: 18s;
+  background: #0c86b5;
+}
+
+.animated .circles li:nth-child(5){
+  left: 65%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 0s;
+  background: #0c86b5;
+}
+
+.animated .circles li:nth-child(6){
+  left: 75%;
+  width: 110px;
+  height: 110px;
+  animation-delay: 3s;
+  background: #085472;
+}
+
+.animated .circles li:nth-child(7){
+  left: 35%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 7s;
+  background: #0c86b5;
+}
+
+.animated .circles li:nth-child(8){
+  left: 50%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 15s;
+  animation-duration: 45s;
+  background: #0c86b5;
+}
+
+.animated .circles li:nth-child(9){
+  left: 20%;
+  width: 15px;
+  height: 15px;
+  animation-delay: 2s;
+  background: #0c86b5;
+  animation-duration: 35s;
+}
+
+.animated .circles li:nth-child(10){
+  left: 85%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 0s;
+  animation-duration: 11s;
+  background: #0c86b5;
+}
+
+
+
+@keyframes animate {
+
+  0%{
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+      border-radius: 0;
+  }
+
+  100%{
+      transform: translateY(-1000px) rotate(720deg);
+      opacity: 0;
+      border-radius: 50%;
+  }
+
+}
+.wrapper_login {
+  background: linear-gradient(164deg, #1fddda, #5c7de9);
+  width: 36%;
+  border-radius: 26px;
+  margin-left: -1%;
+  height: fit-content;
+  /* border-radius: 50px; */
+  box-shadow: 0 0 128px 0 rgb(0 0 0 / 10%), 0 32px 64px -48px rgb(0 0 0 / 50%);
+  margin-top: 6%;
+}
+footer {
+    background: linear-gradient(164deg, #1fddda, #5c7de9);
+    position: absolute;
+    margin-top: 600px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+footer p {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  margin-left: 40%;
+}
+.wrapper_mobile {
+  background: transparent;
+  width: 100%;
+  height: 100vh;
+  border-radius: 50px;
+}
+
+.image .img{
+  width: 60px;
+  height: 20px;
+  margin-right: 50px;
+  justify-content: center;
+  align-items: center;
+}
+.ingia{
+  display: contents;
+  justify-content: center;
+}
+/* Login & Signup Form CSS Start */
+.form{
+  padding: 25px 30px;
+}
+.form header{
+  font-size: 25px;
+  font-weight: 600;
+  padding-bottom: 10px;
+  /*border-bottom: 1px solid #e6e6e6;*/
+  margin-left: 145px;
+
+}
+.footer{
+  align-items: center;
+  justify-content: space-between;
+}
+.form form{
+  margin: 20px 0;
+}
+.form form .error-text{
+  color: #721c24;
+  padding: 8px 10px;
+  text-align: center;
+  border-radius: 5px;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  margin-bottom: 10px;
+  display: none;
+}
+.form form .name-details{
+  display: flex;
+}
+.form .name-details .field:first-child{
+  margin-right: 10px;
+}
+.form .name-details .field:last-child{
+  margin-left: 10px;
+}
+.form form .field{
+  display: flex;
+  margin-bottom: 10px;
+  flex-direction: column;
+  position: relative;
+}
+.form form .field label{
+  margin-bottom: 2px;
+}
+.form form .input input {
+  height: 52px;
+  width: 100%;
+  color: black;
+  background-color: #fcfafa;
+  font-size: 19px;
+  padding: 0 20px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+}
+.form .field input{
+  outline: none;
+}
+.form form .image input{
+  font-size: 17px;
+}
+
+.form form .button input {
+  background-color: #ffda00;
+  color: white;
+  border-radius: 20px;
+  font-family: 'montserrat', sans-serif;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: lowercase;
+  line-height: 40px;
+  height: 50px;
+  width: 100%;
+  margin-top: 25px;
+  border: none;
+  cursor: pointer;
+}
+.form form .button input:hover{
+  background-color: white;
+  color: black;
+}
+.form form .field i{
+  position: absolute;
+  right: 15px;
+  top: 70%;
+  color: #ccc;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+.form form .field i.active::before{
+  color: #333;
+  content: "\f070";
+}
+.form .link{
+  text-align: center;
+  margin: 10px 0;
+  font-size: 17px;
+}
+.form .link a{
+  color: white;
+  width: 50px;
+  height: 50px;
+}
+.form .linktext{
+  background: #333;
+  border-radius: 5px;  
+  font-size: 15px;
+  
+}
+.form .link a:hover{
+  text-decoration: underline;
+}

@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+.body.darkmode {
+    background: black;
+}
+body{
+    background: white;
+}
+.header {
+    background: linear-gradient(159deg, #0a7aff, #16fbf2);
+    position: fixed;
+    padding: 4px;
+    display: flex;
+    width: 100%;
+    justify-content: start;
+}
+.responds {
+    padding-top: 20%;
+    position: absolute;
+}
+img.answerer {
+    width: 70px;
+    height: 70px;
+    border-radius: 70px;
+    object-fit: cover;
+}
+.answerer {
+    display: flex;
+    align-items: center;
+    margin-left: 3px;
+    margin-top: 6px;
+}
+img.answer {
+    width: 78%;
+    margin-left: 16%;
+    border-radius: 20px;
+}
+p.answers {
+    background: linear-gradient(45deg, #308edfd4, #aa3fe9e3);
+    border-radius: 23px 23px 12px 23px;
+    padding: 10px;
+    max-width: 82%;
+    color: white;
+    font-size: 19px;
+}
+p.answer {
+    background: #12d2f6;
+    margin-left: 17%;
+    border-radius: 20px;
+    padding: 8px;
+    font-size: 20px;
+    max-width: 82%;
+    color: white;
+}
+img.answer {
+    width: 83%;
+    margin-left: 16%;
+    border-radius: 20px;
+}
+p.uname {
+    font-size: 23px;
+    margin-top: -26px;
+    margin-left: 9px;
+}
+.controls {
+    position: fixed;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-top: 91vh;
+    width: 100%;
+    background: inherit;
+    height: 9%;
+}
+input[type="text"] {
+    width: 89%;
+    background: linear-gradient(45deg, #918e8e, #898686b8);
+    font-size: 23px;
+    height: 90%;
+    padding: 8px;
+    color: inherit;
+    border-radius: 35px;
+    border: none;
+    padding-left: 25px;
+}
+img.send {
+    width: 35px;
+    margin-top: 0px;
+}
+button.send{
+    background: none;
+    border: none;
+}
+.header {
+    background: linear-gradient(159deg, #0a7aff, #16fbf2);
+    position: fixed;
+    padding: 4px;
+    display: flex;
+    width: 100%;
+    justify-content: start;
+}

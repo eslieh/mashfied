@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+body {
+  display: block;
+  align-items: center;
+  justify-content: center;
+}
+::-webkit-scrollbar{
+  width: 2px;
+}
+::-webkit-scrollbar:hover{
+  width: 5px;
+}
+.animated .context {
+  width: 100%;
+  position: absolute;
+  top:50vh;
+  
+}
+
+.animated .context h1{
+  text-align: center;
+  color: rgb(231, 15, 15);
+  font-size: 50px;
+}
+
+.welcome-text {
+  padding: 12%;
+  height: 41vh;
+}
+
+.welcomer {
+  display: flex;
+}
+p.mashfied {
+  background: linear-gradient(45deg, #66c8f7, #0043ffd9);
+  width: 45px;
+  height: 45px;
+  color: transparent;
+  border-radius: 26px 26px 6px 26px;
+}
+p.name {
+  font-size: 45px;
+  margin-top: -3px;
+  color: black;
+  font-weight: 400;
+}
+p.text {
+  color: black;
+}
+
+.wrapper_login {
+  background: linear-gradient(164deg, #1fddda, #5c7de9);
+  width: 91%;
+  border-radius: 26px;
+  margin-left: 5%;
+  height: fit-content;
+  /* border-radius: 50px; */
+  box-shadow: 0 0 128px 0 rgb(0 0 0 / 10%), 0 32px 64px -48px rgb(0 0 0 / 50%);
+}
+footer {
+    background:linear-gradient(64deg, #1fddda, #5c7de9);
+    position: absolute;
+    margin-top: 600px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+footer p {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  margin-left: 40%;
+}
+.wrapper_mobile {
+  background: transparent;
+  width: 100%;
+  height: 100vh;
+  border-radius: 50px;
+}
+
+.image .img{
+  width: 60px;
+  height: 20px;
+  margin-right: 50px;
+  justify-content: center;
+  align-items: center;
+}
+.ingia{
+  display: contents;
+  justify-content: center;
+}
+/* Login & Signup Form CSS Start */
+.form{
+  padding: 25px 30px;
+}
+.form header {
+  font-size: 25px;
+  font-weight: 600;
+  display: flex;
+  padding-bottom: 10px;
+  justify-content: center;
+}
+.footer {
+  align-items: center;
+  justify-content: space-between;
+  display: block;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(121deg, #418cfbad, #2a65ff);
+  padding: 18px;
+  padding-left: 33vw;
+  margin-top: 6vh;
+}
+.form form{
+  margin: 20px 0;
+}
+.form form .error-text{
+  color: #721c24;
+  padding: 8px 10px;
+  text-align: center;
+  border-radius: 5px;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  margin-bottom: 10px;
+  display: none;
+}
+.form form .name-details{
+  display: flex;
+}
+.form .name-details .field:first-child{
+  margin-right: 10px;
+}
+.form .name-details .field:last-child{
+  margin-left: 10px;
+}
+.form form .field{
+  display: flex;
+  margin-bottom: 10px;
+  flex-direction: column;
+  position: relative;
+}
+.form form .field label{
+  margin-bottom: 2px;
+}
+.form form .input input{
+  height: 40px;
+  width: 100%;
+  color: black;
+  background-color: #fcfafa;
+  font-size: 19px;
+  padding: 0 20px;
+  border-radius: 21px;
+  border: 1px solid #ccc;
+}
+.form .field input{
+  outline: none;
+}
+.form form .image input{
+  font-size: 17px;
+}
+
+.form form .button input {
+  background-color: #ffda00;
+  color: white;
+  border-radius: 20px;
+  font-family: 'montserrat', sans-serif;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: lowercase;
+  line-height: 40px;
+  height: 50px;
+  width: 100%;
+  margin-top: 25px;
+  border: none;
+  cursor: pointer;
+}
+.form form .button input:hover{
+  background-color: white;
+  color: black;
+}
+.form form .field i{
+  position: absolute;
+  right: 15px;
+  top: 70%;
+  color: #ccc;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+.form form .field i.active::before{
+  color: #333;
+  content: "\f070";
+}
+.form .link{
+  text-align: center;
+  margin: 10px 0;
+  font-size: 17px;
+}
+.form .link a{
+  color: white;
+  width: 50px;
+  height: 50px;
+}
+.form .linktext{
+  background: #333;
+  border-radius: 5px;  
+  font-size: 15px;
+  
+}
+.form .link a:hover{
+  text-decoration: underline;
+}

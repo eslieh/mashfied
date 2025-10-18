@@ -1,0 +1,1 @@
+<imgs src="logo.png" alt="" class="imd">
